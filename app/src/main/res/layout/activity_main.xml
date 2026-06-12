@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000">
+
+    <!-- BARRA DE PESTAÑAS SUPERIOR (Optimizado para Android TV - Ahora con 6 Pestañas) -->
+    <LinearLayout
+        android:id="@+id/tab_bar"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:orientation="horizontal"
+        android:background="#0F0F0F"
+        android:gravity="center_vertical"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MegaTVProPlusMex v1"
+            android:textColor="#E53935"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginRight="12dp" />
+
+        <!-- 1. Parrilla TV -->
+        <Button
+            android:id="@+id/btn_parrilla_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Parrilla TV"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:layout_marginRight="4dp" />
+
+        <!-- 2. Pelota Libre -->
+        <Button
+            android:id="@+id/btn_pelota_libre"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Pelota Libre"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:layout_marginRight="4dp" />
+
+        <!-- 3. Fútbol Libres (Respaldo) -->
+        <Button
+            android:id="@+id/btn_futbol_libres"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Fútbol Libres"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:layout_marginRight="4dp" />
+
+        <!-- 4. Canales México -->
+        <Button
+            android:id="@+id/btn_canales_mexico"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Canales México"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:layout_marginRight="4dp" />
+
+        <!-- 5. CXTv México -->
+        <Button
+            android:id="@+id/btn_cxtv_live"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="CXTv México"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:layout_marginRight="4dp" />
+
+        <!-- 6. Photocall TV -->
+        <Button
+            android:id="@+id/btn_photocall_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Photocall TV"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:focusable="true"
+            android:background="@drawable/tab_button_selector"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp" />
+
+    </LinearLayout>
+
+    <!-- CONTENEDOR PRINCIPAL DEL WEBVIEW -->
+    <FrameLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#000000">
+
+        <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:focusable="true"
+            android:focusableInTouchMode="true" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_gravity="top"
+            android:indeterminate="true"
+            android:progressTint="#E53935"
+            android:indeterminateTint="#E53935"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>
